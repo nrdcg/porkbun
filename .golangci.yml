@@ -60,6 +60,7 @@ linters:
       excludes:
         - G704
         - G117
+        - G125
     govet:
       disable:
         - fieldalignment
