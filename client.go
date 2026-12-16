@@ -1,4 +1,4 @@
-// Package porkbun contains a client of the DNS API of Porkdun.
+// Package porkbun contains a client of the DNS API of Porkbun.
 package porkbun
 
 import (
@@ -20,7 +20,7 @@ const statusSuccess = "SUCCESS"
 // DefaultTTL The minimum and the default is 300 seconds.
 const DefaultTTL = "300"
 
-// Client an API client for Porkdun.
+// Client an API client for Porkbun.
 type Client struct {
 	secretAPIKey string
 	apiKey       string
@@ -145,7 +145,7 @@ func (c *Client) DeleteRecord(ctx context.Context, domain string, id int) error 
 	return nil
 }
 
-// RetrieveRecords retrieve all editable DNS records associated with a domain.
+// RetrieveRecords retrieves all editable DNS records associated with a domain.
 func (c *Client) RetrieveRecords(ctx context.Context, domain string) ([]Record, error) {
 	endpoint := c.BaseURL.JoinPath("dns", "retrieve", domain)
 
@@ -168,7 +168,7 @@ func (c *Client) RetrieveRecords(ctx context.Context, domain string) ([]Record, 
 	return retrieveResp.Records, nil
 }
 
-// RetrieveSSLBundle retrieve the SSL certificate bundle for the domain.
+// RetrieveSSLBundle retrieves the SSL certificate bundle for the domain.
 func (c *Client) RetrieveSSLBundle(ctx context.Context, domain string) (SSLBundle, error) {
 	endpoint := c.BaseURL.JoinPath("ssl", "retrieve", domain)
 

@@ -85,7 +85,7 @@ type retrieveResponse struct {
 	Records []Record `json:"records"`
 }
 
-// SSLBundle a  SSL certificate bundle.
+// SSLBundle an SSL certificate bundle.
 type SSLBundle struct {
 	IntermediateCertificate string `json:"intermediatecertificate"`
 	CertificateChain        string `json:"certificatechain"`
